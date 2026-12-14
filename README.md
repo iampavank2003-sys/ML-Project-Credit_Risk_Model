@@ -2,7 +2,7 @@
 
 A credit risk model that predicts the probability that a loan applicant will default. It turns that probability into a credit score (300–900) and a rating (Poor / Average / Good / Excellent). The model is served through a Streamlit web app.
 
-**Live demo:** _coming soon_
+**Live demo:** https://ml-project-credit-risk-model-bypk.streamlit.app/
 
 ## Model
 
