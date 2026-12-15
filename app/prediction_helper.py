@@ -100,3 +100,11 @@ def calculate_credit_score(input_df, base_score=300, scale_length=600):
     rating = get_rating(credit_score[0])
 
     return default_probability.flatten()[0], int(credit_score[0]), rating
+
+
+# The Streamlit Cloud deployment uses this file as its main module, so when it is
+# run directly, show the UI from main.py (run_path re-executes it on every rerun).
+if __name__ == '__main__':
+    import runpy
+
+    runpy.run_path(str(Path(__file__).resolve().parent / 'main.py'), run_name='__main__')
